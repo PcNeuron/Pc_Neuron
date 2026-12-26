@@ -1,0 +1,4 @@
+PC_Neuron AI Technician v0.4 - Portable build kit
+Bu ZIP tayyor EXE emas. Windows uchun portable EXE/papka yaratish skripti va manba kodlari mavjud.
+Windows'da build_portable.bat ni ishga tushiring. Yig'ish uchun internet va Python 3 kerak.
+Tayyor dist\PC_Neuron_Portable papkasini boshqa Windows kompyuterda Python'siz ishlatish mumkin.
